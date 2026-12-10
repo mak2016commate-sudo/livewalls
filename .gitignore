@@ -1,0 +1,8 @@
+*.xcodeproj
+Generated/
+build/
+ipa_root/
+*.ipa
+DerivedData/
+.DS_Store
+.build/
